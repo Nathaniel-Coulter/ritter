@@ -1,0 +1,21 @@
+{
+ "study":"2.0, retrospective 2006-2010. No evaluation data used to tune.",
+ "seed":2026,"folds":"2004 start, expanding, 2005 calendar quarters, maturity strictly before block and test start",
+ "last_fit":20051229,"cut":20060103,"end":[20061229,20101231],"start":[20040102,20030102],
+ "selection":"mean of daily cross-sectional MSE. Exact tie: Elastic, Quadratic, Spline, Boost then stable grid order. Zero benchmark excluded.",
+ "elastic":{"share":[0.2,0.6,1],"fraction":[1,0.3,0.1,0.03,0.01,0.003,0.001]},
+ "quadratic":[0.0001,0.001,0.01,0.1,1,10,100],
+ "spline":{"knots":[4,6,8],"ridge_per_row":[0.0001,0.001,0.01,0.1,1,10,100],"design":"standardized cubic B splines. unique training quantiles, constant beyond boundary. drop constants."},
+ "boost":{"leaves":[7,15],"rates":[0.03,0.08],"rounds":[80,160],"l2":[0.1,1.0],"min_samples_leaf":1000,"early_stopping":false},
+ "missing":"Training medians only for signals, flag unavailable history ineligible. Fail on invalid required risk or labels. Missing marks for residual inventory: carry previous mark explicitly as stale with incomplete flag.",
+ "risk":["D1","D252","F1","F252"],"eigen_tolerance":1e-11,"kappa":0.00001,"cap":1000000000,
+ "payoff":["clip 0.25","raw","clip 0.20","event-only 20070619","omit event security","omit event day"],
+ "lag":"previous supplied session by ID, DailyVolume >0 finite, alternatives CompositeVolume and lagged finite positive spread with DailyVolume",
+ "timing":"one actual session delay from baseline. Blocked test freezes DailyVolume-screened book where lagged volume or quote unusable. Unobserved payoffs carried at stale value and marked incomplete. Lag comparison excludes first date.",
+ "combined":"selected forecast, F1 and F252, lagged DailyVolume, original sizing, costs 0 and 5 bp",
+ "turnover":"full union from cash, prior total return drift, no drift and capped drift separately, no annual resets, optional exit once after last payoff",
+ "cost_bp":[0,1,2,5,10,20],"borrow_bp":[0,50,200],"basis":252,"rolling":63,
+ "bootstrap":{"draws":20000,"blocks":[10,5,20],"percentiles":[2.5,97.5],"method":"paired circular trim, reset seed per period and length","hac_lags":10},
+ "primary_contrast":"selected vs baseline mean daily Y loss, primary 2006. Other comparisons exploratory.",
+ "benchmark":{"sizes":[256,768,1280],"dates":[20030102,20040102,20050103,20060103,20070619,20080916,20101231],"repeats":9,"rhs":4}
+}

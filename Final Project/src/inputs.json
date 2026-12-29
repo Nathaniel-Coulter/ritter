@@ -1,0 +1,19 @@
+{
+  "covariance.2003.parquet": "c92135375884cc2b4fa3f9f101ce0e745df25f678857544852cd92ae5ec8d9bd",
+  "covariance.2004.parquet": "600b99df7830632eb420f77021d3dd311974d174e67fc18b28fe8fd5ecfecf74",
+  "covariance.2008.parquet": "e0c55990abe3b78393cefd3c78eec73249f1011dfba2a0df6b3ffbcff26ed0ff",
+  "covariance.2009.parquet": "29fa8bb7e93d36e384d53ac6174c2b20595641cb118e3f4021a9440d9d126475",
+  "load_parquet_data.py": "b700cb466b97ae5dfef1a4a11833501d9962f370dc8a54dc80bd0920bec96498",
+  "pandas-frames.2004.parquet": "693557755da58802d503e45079d101a4ce6e7b3e73d893748e25bc10956f1580",
+  "pandas-frames.2006.parquet": "b194891842afe5ecd0ad65e543ac45a291ea8ce142aaddb24c26f28dd32abc8a",
+  "pandas-frames.2009.parquet": "37e76fe83e837b316afff85f0d5823eabae3af31b4ecbf4e8e86f43b6220fe63",
+  "pandas-frames.2010.parquet": "475e31f9e831e40b6b2678973484c4e42f098042fff2cf31a2f4de26ac646324",
+  "covariance.2005.parquet": "be858d23813b40811d60d950123e5d83ab0280de54e95923129d22f02c83200b",
+  "covariance.2006.parquet": "ae51315ac6a58f7a2a2b191056529c7d661ce13507b37b4fb1f3907079b8bbea",
+  "covariance.2007.parquet": "e5281817dd8919782d208159c0f37aecfc365931416df83f685aba769dcf5837",
+  "covariance.2010.parquet": "a2029d34d10d6b711e1b594dc88273ff0ea67211fc8ce215aa51908d754692c7",
+  "pandas-frames.2003.parquet": "5a3500cb1bb47d8c3a86256580559b4648c736f162ffb3aedb3e3cb0b6eca08a",
+  "pandas-frames.2005.parquet": "f27257cdd9969d7f2b67ef16607b757031bd945ffad8c4a41939a13d998fa222",
+  "pandas-frames.2007.parquet": "f64c60b0217ae5502ab58662ca93daa4ba9205598351ff64a33132db99388daa",
+  "pandas-frames.2008.parquet": "8aa1d1bb7e0aae8a839c32d8b27468e0ce5f42056f70db8fd423f0ba9b3ea82b"
+}
