@@ -1,0 +1,29 @@
+run,parent,model,risk,scale,sizing,screen,timing
+A,archive,Elastic,D1,1,optimal,cap,close
+Main,A,Spline,D1,1,optimal,cap,close
+BElastic,A,Elastic,D1,1,optimal,cap,close
+BQuadratic,A,Quadratic,D1,1,optimal,cap,close
+BSpline,A,Spline,D1,1,optimal,cap,close
+BBoost,A,Boost,D1,1,optimal,cap,close
+CD252,A,Elastic,D252,252,fixed,cap,close
+DD252,A,Elastic,D252,252,optimal,cap,close
+MD252,DD252,Elastic,D252,252,matched,cap,close
+CF1,A,Elastic,F1,1,fixed,cap,close
+DF1,A,Elastic,F1,1,optimal,cap,close
+MF1,DF1,Elastic,F1,1,matched,cap,close
+CF252,A,Elastic,F252,252,fixed,cap,close
+DF252,A,Elastic,F252,252,optimal,cap,close
+MF252,DF252,Elastic,F252,252,matched,cap,close
+Edaily,A,Elastic,D1,1,optimal,daily,close
+Ecomposite,A,Elastic,D1,1,optimal,composite,close
+Equoted,A,Elastic,D1,1,optimal,quoted,close
+UF1,Main,Spline,F1,1,optimal,cap,close
+GF1,UF1,Spline,F1,1,optimal,daily,close
+MGF1,GF1,Spline,F1,1,matched,daily,close
+UF252,Main,Spline,F252,252,optimal,cap,close
+GF252,UF252,Spline,F252,252,optimal,daily,close
+MGF252,GF252,Spline,F252,252,matched,daily,close
+MMain,Main,Spline,D1,1,matched,cap,close
+Delay,A,Elastic,D1,1,lagged,cap,next
+Blocked,Edaily,Elastic,D1,1,inventory,daily,volume and quote
+Dual,Edaily,Elastic,D1,1,inventory,daily,both volume fields

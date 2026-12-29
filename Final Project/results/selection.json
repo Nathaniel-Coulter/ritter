@@ -1,0 +1,15 @@
+{
+  "selected": "Spline",
+  "baseline": "Elastic",
+  "settings": {
+    "Spline": "('Spline', 6, 1)",
+    "Elastic": "('Elastic', 0.2, 0.1)",
+    "Boost": "('Boost', 7, 0.03, 80, 0.1)",
+    "Quadratic": "('Quadratic', 0.0, 1.0)"
+  },
+  "last_label": 20051230,
+  "first_test": 20060103,
+  "fit_hash": "0ea679d9e75602bd1290f45d372c809d7450d4fcaf036b239143415a6c834770",
+  "validation": "a16c2d71107456ddfe08acad2f9bcaf459b7ecfd3972f448106cd8cfe24e22e6",
+  "design": "f0ebd615f9be0e46d0f897372e2db61ed2bb5b36131e72493a0e7507fbcecfe4"
+}
